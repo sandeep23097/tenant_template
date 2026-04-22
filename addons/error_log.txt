@@ -1,0 +1,128 @@
+2026-03-31 17:47:16 - //=================Addon Folder uploading started.=================//
+2026-03-31 17:47:16 - New addon Uploading started on Addons Folder.
+2026-03-31 17:48:23 - //=================Addon Folder uploading started.=================//
+2026-03-31 17:48:23 - New addon Uploading started on Addons Folder.
+2026-03-31 17:48:23 - Starting the unzip the addon folder.
+2026-03-31 17:48:23 - File unzipped successfully to:/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance
+2026-03-31 17:48:23 - successfully decoded JSON file /Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/addon_info.json
+2026-03-31 17:48:23 - inserted addon info details to addons table
+2026-03-31 17:48:39 - *************************************************************************************************************
+2026-03-31 17:48:39 - successfully decoded JSON file /Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/addon_info.json
+2026-03-31 17:48:39 - //================= Before install/update backup process has started =================//
+2026-03-31 17:48:39 - Directory created successfully.:/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/backup/backup_info.json
+2026-03-31 17:48:39 - Data successfully written to /Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/backup/backup_info.json
+2026-03-31 17:48:39 - //================= Copying Backup files process has started =================//
+2026-03-31 17:48:39 - //================= Copying Backup files process has ended successfully =================//
+2026-03-31 17:48:39 - //================= Before install/update Backup process has ended =================//
+2026-03-31 17:48:39 - //================= New Addon Smart School QR Code Attendance installing process has started =================//
+2026-03-31 17:48:39 - //================= New Addon Smart School QR Code Attendance file copy process has started =================//
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/backend/images/checking-attendance.svg
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/backend/images/checking-attendance.png
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/backend/qrattendance/attendance_card-1.png
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/backend/qrattendance/success.mp3
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/backend/qrattendance/style.css
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/backend/qrattendance/html5-qrcode.min.js
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/backend/qrattendance/attendance_card.png
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/core/MY_Addon_QRAttendanceController.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/config/qrattendance-config.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Albanian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Macedonian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Gujarati/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Malay/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Yiddish/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Dutch/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Korean/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Sundanese/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Punjabi/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Haitian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Maori/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Czech/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Scottish/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Amharic/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Esperanto/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Kurdish/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Catalan/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Irish/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Latvian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Malayalam/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Bosnian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Vietnamese/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Hindi/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Japanese/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Xhosa/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Thai/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/German/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Estonian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Swahili/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Lithuanian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Croatia/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Latin/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Galician/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Hungarian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Sinhala/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Welsh/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Azerbaijan/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Urdu/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Romanian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Uzbek/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Telugu/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Javanese/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Turkish/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Russian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Maltese/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Georgian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Icelandic/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Italian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/English/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Tagalog/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Greek/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Norwegian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Afrikaans/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Portuguese/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Hebrew/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Finnish/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Danish/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Slovenian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Polish/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/French/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Swedish/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Kannada/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Slovakian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Mongolian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Spanish/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Tamil/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Chinese/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Persian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Indonesian/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Arabic/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Lao/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Marathi/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Nepali/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Bengali/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Basque/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Malagasy/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/language/Cebuano/app_files/qrcode_lang.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/models/qrattendance/Qrsetting_model.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/controllers/admin/qrattendance/Attendance.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/controllers/admin/qrattendance/Qrsetting.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/controllers/admin/qrattendance/Setting.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/views/admin/qrattendance/scannergun.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/views/admin/qrattendance/index.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/views/admin/qrattendance/setting.php
+2026-03-31 17:48:39 - File was Copied successfully in location -/Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/files/application/views/admin/qrattendance/_getProfileDetail.php
+2026-03-31 17:48:39 - //================= New Addon Smart School QR Code Attendance file copy process has ended =================//
+2026-03-31 17:48:39 - Loaded SQL file: /Applications/XAMPP/xamppfiles/htdocs/school/./addons/qr_code_attendance/installer/install/db/db.sql
+2026-03-31 17:48:39 - Starting multi-query execution...
+2026-03-31 17:48:39 - Query chunk executed successfully.
+2026-03-31 17:48:39 - Query chunk executed successfully.
+2026-03-31 17:48:39 - Query chunk executed successfully.
+2026-03-31 17:48:39 - Query chunk executed successfully.
+2026-03-31 17:48:39 - Query chunk executed successfully.
+2026-03-31 17:48:39 - Query chunk executed successfully.
+2026-03-31 17:48:39 - Query chunk executed successfully.
+2026-03-31 17:48:39 - Query chunk executed successfully.
+2026-03-31 17:48:39 - Query chunk executed successfully.
+2026-03-31 17:48:39 - Query chunk executed successfully.
+2026-03-31 17:48:39 - Query chunk executed successfully.
+2026-03-31 17:48:39 - SQL Execution finished with status: SUCCESS
+2026-03-31 17:48:39 - //================= New Addon qr_code_attendance process has ended =================//
